@@ -20,6 +20,8 @@
 
 详细用法见 [`method-harvest/SKILL.md`](method-harvest/SKILL.md)，安装与维护见 [`method-harvest/README.md`](method-harvest/README.md)。
 
+想先通读一遍再动手，看 [完整解读页](docs/method-harvest-explainer.html)：一个单文件 HTML，讲清边界、闭环、置信度机制、五个命令、文件结构和实战数据。
+
 ## 验证
 
 ```bash
